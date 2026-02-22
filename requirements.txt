@@ -3,7 +3,7 @@ aiohttp==3.9.5
 numpy==1.26.4
 pillow==10.2.0
 psutil
-kurigram==2.2.1
+kurigram==2.2.19
 py-tgcalls==0.9.7
 python-dotenv==1.0.1
 tgcrypto==1.2.5
